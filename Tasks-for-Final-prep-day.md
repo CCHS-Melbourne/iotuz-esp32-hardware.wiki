@@ -9,6 +9,7 @@
 
 ### To Do
 * Drill holes in Battery Holders to fit thermal cut out.
+* Sand down cutout problems on the arcs.
 * Bag all components ready to be distributed to participants.
 * - 1x IoTuz Board in bubble wrap.
 * - 1x Battery and battery box.
