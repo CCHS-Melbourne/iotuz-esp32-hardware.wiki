@@ -1,4 +1,9 @@
+### Things to bring
+* JonO: USB cables
+* JonO: USB power supplies for IoT demo
+* JohnS: Desk protectors
 
+### To Do
 * Drill holes in Battery Holders to fit thermal cut out.
 * Bag all components ready to be distributed to participants.
 * - 1x IoTuz Board in bubble wrap.
@@ -17,12 +22,17 @@
 * - 1x Speaker (TBC)
 * - 1x How To Solder card.
 
-
 ### Soldering Tasks
 * Solder on ESP32 chip
 * Salvage CN3063 battery charge chips.
 * Solder on CN3063 battery charge chip.
 * Solder on missing thermister where required.
 
-
 * Run test suite.
+
+### Packing list (tools, parts, etc)
+* - ?x soldering irons
+
+### Packing list for Jeep
+* - 2x Soldering irons from @bob
+* - Desk protectors
