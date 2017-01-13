@@ -1,4 +1,4 @@
-# What's in the Box (well, the bag really)
+(well, it's really a bag)
 
 * 1x Fantastic IoTuz Board.
 * 1x Micro USB Cable.
