@@ -1,7 +1,8 @@
 ### Things to bring
 * JonO: USB cables
 * JonO: USB power supplies for IoT demo
-* JohnS: Desk protectors
+* JohnS: 9x Desk protectors
+* JohnS: How to Solder cards
 * JohnS: Batteries
 * JohnS: Ziplock Bags
 * JohnS: Thermisters
