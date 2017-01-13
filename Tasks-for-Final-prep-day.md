@@ -31,6 +31,7 @@
 * Salvage CN3063 battery charge chips.
 * Solder on CN3063 battery charge chip.
 * Solder on missing thermister where required.
+* Solder on R32 and R24
 
 * Run test suite.
 
