@@ -1,12 +1,28 @@
-# Tasks for Final prep day on Saturday, 14th of January.
 
 * Drill holes in Battery Holders to fit thermal cut out.
 * Bag all components ready to be distributed to participants.
-* * 1x Battery and battery box.
-* * 1x USB Cable
+* - 1x IoTuz Board in bubble wrap.
+* - 1x Battery and battery box.
+* - 1x USB Cable
+* - 1x LCD display
+* - 1x Battery Socket
+* - 2x 8mm LED's
+* - 1x IR LED
+* - 1x IR receiver
+* - 1x Joystick (plus hat)
+* - 1x Rotary Encoder (plus hat)
+* - 2x long buttons
+* - 1x short button
+* - 1x small switch
+* - 1x Speaker (TBC)
+* - 1x How To Solder card.
 
 
 ### Soldering Tasks
 * Solder on ESP32 chip
 * Salvage CN3063 battery charge chips.
 * Solder on CN3063 battery charge chip.
+* Solder on missing thermister where required.
+
+
+* Run test suite.
