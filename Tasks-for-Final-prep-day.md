@@ -36,3 +36,4 @@
 ### Packing list for Jeep
 * - 2x Soldering irons from @bob
 * - Desk protectors
+* - Wireless Access Point
