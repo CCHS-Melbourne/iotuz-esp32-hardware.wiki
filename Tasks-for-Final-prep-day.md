@@ -35,10 +35,10 @@
 * Run test suite.
 
 ### Packing list (tools, parts, etc)
-* - ?x soldering irons
+* ?x soldering irons
 
 ### Packing list for Jeep
-* - 2x Soldering irons from @bob
-* - Desk protectors
-* - Wireless Access Point
-* - Hot air soldering kit
+* 2x Soldering irons from @bob
+* Desk protectors
+* Wireless Access Point
+* Hot air soldering kit
