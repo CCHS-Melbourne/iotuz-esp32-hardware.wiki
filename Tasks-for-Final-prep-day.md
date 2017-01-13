@@ -33,6 +33,7 @@
 * Solder on CN3063 battery charge chip.
 * Solder on missing thermister where required.
 * Solder on R32 and R24
+* Solder 12k pullup on reset
 
 * Run test suite.
 
