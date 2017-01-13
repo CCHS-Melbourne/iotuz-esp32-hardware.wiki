@@ -4,6 +4,7 @@
 * JohnS: Desk protectors
 * JohnS: Batteries
 * JohnS: Ziplock Bags
+* JohnS: Thermisters
 
 ### To Do
 * Drill holes in Battery Holders to fit thermal cut out.
