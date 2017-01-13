@@ -2,6 +2,8 @@
 * JonO: USB cables
 * JonO: USB power supplies for IoT demo
 * JohnS: Desk protectors
+* JohnS: Batteries
+* JohnS: Ziplock Bags
 
 ### To Do
 * Drill holes in Battery Holders to fit thermal cut out.
