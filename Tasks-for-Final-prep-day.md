@@ -41,3 +41,4 @@
 * - 2x Soldering irons from @bob
 * - Desk protectors
 * - Wireless Access Point
+* - Hot air soldering kit
