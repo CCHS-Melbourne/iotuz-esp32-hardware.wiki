@@ -146,8 +146,8 @@ This will start a mosquitto subscribe process to print all MQTT topics starting 
 Things to try:
 
 * If you want to try Arduino on the IoTuZ board, some steps are below under [Using Arduino IDE](#Using-Arduino-IDE). This is a great option if you are new to embedded development.
-* Browse the ESP32-IoTuz code! This code uses a mixture of esp32-idf and Arduino (Mark's talk will explain this.)
-* If you're feeling particularly confident, take a look at the [open issues on github](https://github.com/CCHS-Melbourne/iotuz-esp32-firmware/issues) .
+* Browse the **iotuz-esp32-firmware** code! This code uses a mixture of esp32-idf and Arduino (Mark's talk will explain this).
+* If you're feeling particularly confident, take a look at the [open issues on github](https://github.com/CCHS-Melbourne/iotuz-esp32-firmware/issues).
 
 
 # Using Arduino IDE
