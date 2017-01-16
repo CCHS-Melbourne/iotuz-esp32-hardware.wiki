@@ -154,10 +154,10 @@ Things to try:
 
 There are install instructions for getting the ESP32 running in the Arduino IDE at https://github.com/espressif/arduino-esp32#installation-instructions
 
-The [http://www.openhardwarecom.org/wiki/OHC2017/ Open Hardware Miniconf 2017] won't be using the ESP32 Arduino environment, however it's still quite usable, especially for basic stuff and testing. Most functions in the ESP-IDF are exposed and available in ESP Arduino shortly after they appear in ESP-IDF.
+The [Open Hardware Miniconf 2017](http://www.openhardwarecom.org/wiki/OHC2017/) won't be using the ESP32 Arduino environment, however it's still quite usable, especially for basic stuff and testing. Most functions in the ESP-IDF are exposed and available in ESP Arduino shortly after they appear in ESP-IDF.
 
 ## IoTuz Test Code (Arduino)
 
-As part of the main [https://github.com/CCHS-Melbourne/IoTuz IoTuz repo], there is some [https://github.com/CCHS-Melbourne/IoTuz/tree/master/Software/Snippets Test code] for confirming that hardware on the IoTuz is working as expected.
+As part of the main [IoTuz repo](https://github.com/CCHS-Melbourne/IoTuz), there is some [Test code](https://github.com/CCHS-Melbourne/IoTuz/tree/master/Software/Snippets) for confirming that hardware on the IoTuz is working as expected.
 
 This hardware is in the form of Arduino "sketches" so you will need the Arduino IDE installed, rather than the ESP-IDF.
