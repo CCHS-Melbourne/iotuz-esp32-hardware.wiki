@@ -13,7 +13,7 @@ Errata for Tuesday 2017-01-17
 * A small number of IoTuz PCBs do not have the
   [CN3063 charge controller](https://wheresup.com/image/event/800-800-0-0-_b554647c5dd9d6bb4435d47213fbd79eb40214f0c56.jpg) (U201)
   installed and we will let you know when this can be rectified.
-  This means that your IoTuz PCB may not charge the LiPo battery,
+  This means that your IoTuz PCB may not charge the Lithium Ion battery,
   but works in every other way
 
 * IoTuz PCBs with the CN3063 charge controller fitted will have a modified
@@ -37,9 +37,9 @@ mistake.  It is best to "check twice" and "solder once" :)
 Before powering up your IoTuz PCB for the first time, it is strongly
 recommended that you ...
 
-* Do NOT insert the LiPo battery until after you have checked correct
+* Do NOT insert the Lithium Ion battery until after you have checked correct
   IoTuz operation by powered up using a USB cable.  Don't forget to
-  remove power when inserting or removing the LiPo battery
+  remove power when inserting or removing the battery
 
 * Use a multimeter to test that there isn't a short-circuit between
   ground (GND) and the +5V power supply and also the 3.3V (+3V3) power
@@ -58,13 +58,16 @@ recommended that you ...
   experienced, then you are probably still hurting from your
   most recent mistake :)
 
-Please treat the LiPo battery with great care.  There can be a lot of
+Important Battery Notes
+-----------------------
+
+Please treat the Lithum Ion battery with great care.  There can be a lot of
 stored energy potential in these devices and they are not resilient to
-mistreatment.  Please take care not to puncture the LiPo battery when
+mistreatment.  Please take care not to puncture the battery when
 inserting or removing it from the battery holder, which is a tight fit.
-Never use a sharp object to assist in removing the LiPo battery. When
-travelling, especially on airplanes, place the LiPo battery in the
-supplied orange box.  And yes, we saw the exact same type of LiPo
+Never use a sharp object to assist in removing the battery. When
+travelling, especially on airplanes, place the battery in the
+supplied orange box.  And yes, we saw the exact same type of
 battery in another project release the
 [magic smoke](https://www.youtube.com/watch?v=l1jmYe7AIXM)
 a few days ago, when a
@@ -252,23 +255,45 @@ Too easy ...
 
 And you are nearly done ... except one last item to fit is the battery holder. 
 
+## READ THIS BEFORE INSTALLING THE BATTERY HOLDER
+
+**Take a close look at your PCB and look for two small red wires attached to the component U202 (next to the battery holder.) If you don't see two red wires, do not attach the battery holder. Your board needs some modifications before you put the battery holder on it or connect a battery. Skip this step for now, and talk to an organiser later to find out more.**
+
+## OK then, to install the battery holder:
+
 Inside the battery holder you'll find small "+" and "-" symbols molded into the plastic. The battery holder will fit either way, so make sure the + is on the left and the - is on the right, as indicated by the markings on the PCB.
 
 You'll also notice a hole drilled in the bottom of the battery holder. This hole needs to clear the tiny temperature sensor already fitted to the PCB, so make sure the battery holder sits down neatly and doesn't foul against the sensor.
 
 ![IoTuz image 21](Images/Assembly/IMG_8495.jpg)
 
-Congratulations !
+# Congratulations !
 
 Complete, except for the speaker and microphone mentioned early.
+
+![IoTuz image 22](Images/Assembly/IMG_8496.jpg)
+
+# Powering On
+
+## Checking for shorts
 
 Before applying power, don't forget to check for solder bridges and
 use a multimeter to ensure that there are no short-circuits between
 power and ground pins.
 
-You can easily do this using a multimeter. Put the multimeter into continuity tester mode, put the black lead on the GND pad at the bottom right corner of the PCB, and touch the red lead to the 5V and 3.3V pads in turn. If the multimeter shows continuity in either case, do NOT apply power to the board until you have found the cause of the short circuit.
+You can easily do this using a multimeter. Put the multimeter into continuity tester ("buzzer") mode, put the black lead on the GND pad at the bottom right corner of the PCB, and touch the red lead to the 5V and 3.3V pads in turn. If the multimeter shows continuity (buzzes) in either case, do NOT apply power to the board until you have found the cause of the short circuit.
 
-![IoTuz image 22](Images/Assembly/IMG_8496.jpg)
+If you're not sure if you've tested the PCB correctly, ask someone to double-check before you plug it in!
+
+## Checking the battery charger
+
+When you plug in the USB cable to a computer, **without a battery in the holder**, the "CHARGE" LED should blink rapidly.
+
+Once you're ready to put in the battery, remove the USB cable again and insert the battery (checking positive and negative ends). Plug the USB cable back in, and you should see the "CHARGE" LED come on solidly.
+
+If you don't see the CHARGE LED doing these two things, come and find an organiser.
+
+# Next Steps
 
 Time to flash some firmware and enjoy your
 [shiny new toy](https://www.youtube.com/watch?v=93lrosBEW-Q) !
