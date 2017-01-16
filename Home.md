@@ -5,6 +5,7 @@ IoTuz is a hardware project originally constructed for the [Open Hardware Minico
 * [Hardware Assembly Instructions](Assembly-Instructions)
 * [Software Setup Instructions](Software-Instructions)
 * [IoTuZ Schematic PDF](https://github.com/CCHS-Melbourne/iotuz-esp32-hardware/raw/master/Circuit/Resources/IoTuz-Schematic.pdf)
+* [Datasheets for onboard devices](https://github.com/CCHS-Melbourne/iotuz-esp32-hardware/tree/master/Circuit/Reference)
 
 # Pinout
 
@@ -65,7 +66,7 @@ PCF8574 I/O expander, connected to I2C bus (address 0x20)
 |  3     | Rotary encoder button  | Digital In      |
 |  4     | SD Card CS Signal      | Digital Out/SPI |
 |  5     | Touch Screen Interrupt | Digital In      |
-|  6     | Touch Screen CS Signal | Digitla Out/SPI |
+|  6     | Touch Screen CS Signal | Digital Out/SPI |
 |  7     | LCD Backlight On       | Digital Out     |
 
 ## I2S Audio Codec Pins
@@ -80,5 +81,3 @@ NAU8814 I2S codec, configured over I2C bus and connected for data streaming over
 | AUX          | Aux line in           | AUX Edge connector pin       |
 
 (Note: schematic shows a 3.5mm jack but this was unfortunately left off the PCB.)
-
-* [Datasheets for onboard devices](https://github.com/CCHS-Melbourne/iotuz-esp32-hardware/tree/master/Circuit/Reference)
