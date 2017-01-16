@@ -154,7 +154,7 @@ Things to try:
 
 There are install instructions for getting the ESP32 running in the Arduino IDE at https://github.com/espressif/arduino-esp32#installation-instructions
 
-The [[OHC2017|Open Hardware Miniconf 2017]] won't be using the ESP32 Arduino environment, however it's still quite usable, especially for basic stuff and testing. Most functions in the ESP-IDF are exposed and available in ESP Arduino shortly after they appear in ESP-IDF.
+The [http://www.openhardwarecom.org/wiki/OHC2017/ Open Hardware Miniconf 2017] won't be using the ESP32 Arduino environment, however it's still quite usable, especially for basic stuff and testing. Most functions in the ESP-IDF are exposed and available in ESP Arduino shortly after they appear in ESP-IDF.
 
 ## IoTuz Test Code (Arduino)
 
