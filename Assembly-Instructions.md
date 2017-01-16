@@ -123,6 +123,9 @@ When placing the IR transmitter, leave enough component leg length to be able
 to bend it at a 90 degree angle.  This makes sense if you want to have two
 IoTuz boards interact via IR when facing each other.
 
+The IR receiver has a flat side and a domed side. Place it so that the
+domed side points away from the PCB.
+
 ![IoTuz image 6](Images/Assembly/IMG_8479.jpg)
 
 The on/off switch is easy.  Unfortunately, the switch does cover the solder
