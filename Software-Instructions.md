@@ -25,11 +25,11 @@ Before the *Open Hardware MiniConf*, we recommended that you complete steps *1-3
 
 # Step 2: USB Serial Drivers
 
-(Windows users only)
+The on-board USB Serial chip for the IoTuz is the Silabs CP2102.
 
-The on-board USB Serial chip for the IoTuz is the CP2102, and you'll need support for this to communicate with the board. You can download drivers from http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx if required.
+For OS X and Windows, you'll need drivers  to communicate with the board. You can download drivers from http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx if required.
 
-If you have a Linux 3.x or later kernel, these drivers are usually supplied by default with the OS Distro. If you roll your own kernel or are using a really stripped down system, you may need to build them from source.
+For Linux, if you have a recent (3.x or later) kernel then these drivers are usually included. If you roll your own kernel or are using a really stripped down system, you may need to build them from source.
 
 # Step 3: Get esp32-iotuz software project
 
