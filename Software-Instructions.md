@@ -10,8 +10,8 @@ The IoTuz uses the ESP32 at its core, and hence the dev environment for the IoTu
 
 # IoTuz Resources
 
-* [IoTuZ repository](https://github.com/CCHS-Melbourne/IoTuz/) has hardware files, some Arduino test programs, and this wiki.
-* [esp32-iotuz project](https://github.com/wolfeidau/esp32-iotuz) has a software project for connecting IoTuZ to the internet via MQTT.
+* [iotuz-esp32-hardware project](https://github.com/CCHS-Melbourne/iotuz-esp32-hardware) has hardware files, some Arduino test programs, and this wiki.
+* [iotuz-esp32-firmware project](https://github.com/CCHS-Melbourne/iotuz-esp32-firmware) has a software project for connecting IoTuZ to the internet via MQTT.
 
 # Setup Steps
 
@@ -31,19 +31,19 @@ For OS X and Windows, you'll need drivers  to communicate with the board. You ca
 
 For Linux, if you have a recent (3.x or later) kernel then these drivers are usually included. If you roll your own kernel or are using a really stripped down system, you may need to build them from source.
 
-# Step 3: Get esp32-iotuz software project
+# Step 3: Get iotuz-esp32-firmware software project
 
-The esp32-iotuz repository is on github:
+The iotuz-esp32-firmware repository is on github:
 
-https://github.com/wolfeidau/esp32-iotuz
+https://github.com/CCHS-Melbourne/iotuz-esp32-firmware
 
 ## Recursively clone the repository
 
 ```
-git clone --recursive https://github.com/wolfeidau/esp32-iotuz
+git clone --recursive https://github.com/CCHS-Melbourne/iotuz-esp32-firmware
 ```
 
-The `clone --recursive` in the command is important because esp32-iotuz contains "git submodules" for various dependencies, including esp-idf itself (in the esp-idf directory) and some Arduino libraries for peripherals, etc. If you miss out on a recursive clone, you'll get a lot of build errors but you can fix this with:
+The `clone --recursive` in the command is important because iotuz-esp32-firmware contains "git submodules" for various dependencies, including esp-idf itself (in the esp-idf directory) and some Arduino libraries for peripherals, etc. If you miss out on a recursive clone, you'll get a lot of build errors but you can fix this with:
 
 ```
 git submodule update --init --recursive
@@ -147,7 +147,7 @@ Things to try:
 
 * If you want to try Arduino on the IoTuZ board, some steps are below under [Using Arduino IDE](#Using-Arduino-IDE). This is a great option if you are new to embedded development.
 * Browse the ESP32-IoTuz code! This code uses a mixture of esp32-idf and Arduino (Mark's talk will explain this.)
-* If you're feeling particularly confident, take a look at the [open issues on github](https://github.com/wolfeidau/esp32-iotuz/issues) .
+* If you're feeling particularly confident, take a look at the [open issues on github](https://github.com/CCHS-Melbourne/iotuz-esp32-firmware/issues) .
 
 
 # Using Arduino IDE
@@ -158,6 +158,6 @@ The [Open Hardware Miniconf 2017](http://www.openhardwarecom.org/wiki/OHC2017/) 
 
 ## IoTuz Test Code (Arduino)
 
-As part of the main [IoTuz repo](https://github.com/CCHS-Melbourne/IoTuz), there is some [Test code](https://github.com/CCHS-Melbourne/IoTuz/tree/master/Software/Snippets) for confirming that hardware on the IoTuz is working as expected.
+As part of the main [IoTuz repo](https://github.com/CCHS-Melbourne/iotuz-esp32-hardware), there is some [Test code](https://github.com/CCHS-Melbourne/iotuz-esp32-hardware/tree/master/Software/Snippets) for confirming that hardware on the IoTuz is working as expected.
 
 This hardware is in the form of Arduino "sketches" so you will need the Arduino IDE installed, rather than the ESP-IDF.
