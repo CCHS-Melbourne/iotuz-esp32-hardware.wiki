@@ -316,6 +316,12 @@ Basically, pins 2 and 4 need to be swapped. The first picture shows the pinout e
 
 #This is wrong:
 See how the pins go 1,2,3,4 counter clockwise? That's wrong.
+
+The net labeled Net-(C93-PAD1) (pad 4) is running off to the microphone input (MIC -) on the audio codec. It should be pin 4 on the device and aligns to pin 2 (GND) of the microphone. 
+
+Likewise, the net labeled GND (pad 2) is running to GND. It aligns to the microphone output (device pin 4).
+
+Pads 1 and 3 are correct as is. Pad 1 running to net Net-(MK91-PAD1) is the power supplied to the microphone and connects to the corresponding pad 1 on the device. Pad 3 is ground.
 ![IoTuz Incorrect Pinout V1.0](Images/Assembly/IncorrectMicrophonePinoutv1.jpg)
 
 
