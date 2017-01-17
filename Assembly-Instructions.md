@@ -312,9 +312,16 @@ Microphone Bodge Instructions
 
 The microphone can be bodged on to the IoTuz v1.0 by attaching 3 small wires from the device to the board. Cutting and jumping is likely too difficult, so the mic will end up hanging. It is suggested that some hot glue or someother adhesive is used to fix it in a nearby location on board.
 
+Basically, pins 2 and 4 need to be swapped. The first picture shows the pinout existing on v1.0.
+
 #This is wrong:
+See how the pins go 1,2,3,4 counter clockwise? That's wrong.
 ![IoTuz Incorrect Pinout V1.0](Images/Assembly/IncorrectMicrophonePinoutv1.jpg)
 
+
 #This is right:
+See how on the recommended pad layout that it goes 1,2,3,4 clockwise? That's right.
 ![IoTuz Correct Pinout V1.0](Images/Assembly/CorrectMicrophonePinoutv1.jpg)
+
+The first image of the microphone is a mechanical drawing showing perspective looking at the bottom of the device. You can mostly ignore it, but it might help in translating where to put the bodge wires. Pins 2 and 3 should be bridged by wire on the device.
 
