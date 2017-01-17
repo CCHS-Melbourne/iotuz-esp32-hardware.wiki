@@ -87,6 +87,8 @@ To exit miniterm.py, type `Ctrl-]`.
 
 Use the "reset" button to restart the ESP32 and watch output from the beginning. (Linux resets automatically when you run `monitor`, other OSes do not.)
 
+If you get an error about --raw, you need to update pyserial by doing something like `pip install --upgrade pyserial`
+
 ## Step 7: Check Everything is working as expected
 
 There's a big wall of information coming from the ESP32, look for some important bits of output hiding in there:
