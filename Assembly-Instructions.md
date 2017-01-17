@@ -306,3 +306,15 @@ Time to flash some firmware and enjoy your
 If you have improvements or suggestions, please make the change / pull request
 or lodge an [issue](https://github.com/CCHS-Melbourne/IoTuz/issues) ...
 thanks !
+
+Microphone Bodge Instructions
+--------
+
+The microphone can be bodged on to the IoTuz v1.0 by attaching 3 small wires from the device to the board. Cutting and jumping is likely too difficult, so the mic will end up hanging. It is suggested that some hot glue or someother adhesive is used to fix it in a nearby location on board.
+
+#This is wrong:
+![IoTuz Incorrect Pinout V1.0](Images/Assembly/IncorrectMicrophonePinoutv1.jpg)
+
+#This is right:
+![IoTuz Correct Pinout V1.0](Images/Assembly/CorrectMicrophonePinoutv1.jpg)
+
