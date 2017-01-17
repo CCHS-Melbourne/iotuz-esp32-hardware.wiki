@@ -294,7 +294,7 @@ When you plug in the USB cable to a computer, **without a battery in the holder*
 
 Once you're ready to put in the battery, remove the USB cable again and insert the battery (checking positive and negative ends). Plug the USB cable back in, and you should see the "CHARGE" LED come on solidly.
 
-If you don't see the CHARGE LED doing these two things, come and find an organiser.
+If you don't see the CHARGE LED doing these two things, **disconnect the USB cable, remove the battery** and then come and find an organiser.
 
 # Next Steps
 
