@@ -25,7 +25,7 @@ Before the *Open Hardware MiniConf*, we recommended that you complete steps *1-3
 
 # Step 2: USB Serial Drivers
 
-The on-board USB Serial chip for the IoTuz is the Silabs CP2102.
+The on-board USB Serial chip for the IoTuz is the Silabs CP2102. Note that the serial device may not show up in /dev until you apply power to the board by installing the power switch.
 
 For OS X and Windows, you'll need drivers  to communicate with the board. You can download drivers from http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx if required.
 
