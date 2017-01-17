@@ -61,6 +61,7 @@ This command will run a text menu configuration interface. Configure the followi
 
 * "WiFi Configuration" -> enter the SSID & Password for the **2.4GHz** conference network (the main network is 5GHz and doesn't work with ESP32).
 * "Serial Flasher Configuration" -> "Serial Port" - set the serial port name (`/dev/ttyXXX` or `COMx` where the ESP32 serial port enumerates.
+* "Serial Flasher Configuration" -> "Serial Port" - set the default baud rate for faster flashing. 921600bps should work fine.
 * (Windows users only) "Serial Flasher Configuration" -> "Before Flashing" -> "Reset with ESP32R0 Workaround". (This is workaround for a serial driver bug when flashing from Windows PCs).
 
 Use "esc" to exit menus and the configuration interface.
